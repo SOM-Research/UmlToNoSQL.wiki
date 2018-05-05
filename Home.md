@@ -1,2 +1,3 @@
 Some raw notes on the project that needs to be formalized in a wiki:
 * Core structure: reification are not performed at the Datastore level, the datastore manages low-level records, and does not know the concrete instance of the middleware, so it cannot reify cross-datastore associations. There is an exception for the `allInstances` method, that returns reified elements (need to check if this is required, see #34)
+* In some cases (that needs to be further investigated, see #2, #3) the Drill server does not start and crashes the application. This may be solved by starting manually a Drill instance from the command line before launching the UmlTo[No]SQL application. Any contribution on this issue is welcome.
